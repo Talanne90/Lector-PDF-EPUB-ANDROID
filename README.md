@@ -76,6 +76,7 @@ A diferencia de los lectores convencionales que pausan la voz al bloquear el tel
 
 ## 🆕 Últimas Mejoras Incorporadas
 
+- **v2.0.1 — Voz neuronal casi inmediata:** el audio empieza a sonar en cuanto se sintetizan las primeras oraciones (antes esperaba el fragmento completo, ~5 s), y saltar de párrafo o cambiar velocidad ya no deja segundos de silencio. Historial completo en [CHANGELOG.md](CHANGELOG.md).
 - **Soporte completo EPUB y TXT:** Incorporación de motores nativos de descompresión y lectura de texto plano sin dependencias externas pesadas.
 - **Silencio total en notificaciones de lectura:** Erradicación definitiva de pitidos o vibraciones entre fragmentos con canal de baja prioridad.
 - **Rango tipográfico hasta 44sp:** Mejor legibilidad para usuarios con debilidad visual o pantallas grandes.
@@ -90,9 +91,10 @@ A diferencia de los lectores convencionales que pausan la voz al bloquear el tel
 
 Puedes descargar el instalador oficial desde la sección de versiones de este repositorio:
 
-- 🚀 **Descargar APK (Última versión):** [**Ir a GitHub Releases (NovelaAudioReader v2.0)**](../../releases/latest) *(~164 MB, versión Release firmada con voces neuronales offline)*
-- 🔒 **Seguridad verificada (0 detecciones):** [Ver reporte oficial en VirusTotal](https://virustotal.com)  
-  `SHA-256: d6dcd3cae2477d7c8c3ffce33d0526959f8219fa523eedbdf2cee3cc579153fa`
+- 🚀 **Descargar APK (Última versión):** [**Ir a GitHub Releases (NovelaAudioReader v2.0.1)**](../../releases/latest) *(~164 MB, versión Release firmada con voces neuronales offline)*
+- 🔒 **Verifica tu descarga:** el SHA-256 del APK v2.0.1 debe ser  
+  `29a88ee9026d1ac22b72ce3b551c77fce1408201c4bd258e6492b1c5ef75d7ac`  
+  Puedes subirlo a [VirusTotal](https://www.virustotal.com) y comparar el hash.
 
 ### Pasos de instalación:
 1. Entra a [**Releases**](../../releases/latest) y descarga el archivo **`.apk`** en tu dispositivo Android.
