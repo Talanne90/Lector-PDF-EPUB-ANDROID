@@ -76,6 +76,7 @@ A diferencia de los lectores convencionales que pausan la voz al bloquear el tel
 
 ## 🆕 Últimas Mejoras Incorporadas
 
+- **v2.1.0 — Carpetas y nuevo diseño:** eliges `Documents/Novelas` una vez y navegas las subcarpetas dentro de la app sin volver a pedir permisos; diseño oscuro sin bordes neón; corregidos el progreso que no se guardaba tras reabrir, pausas a media oración en PDF y números de página leídos en TXT. Detalle en [CHANGELOG.md](CHANGELOG.md).
 - **v2.0.1 — Voz neuronal casi inmediata:** el audio empieza a sonar en cuanto se sintetizan las primeras oraciones (antes esperaba el fragmento completo, ~5 s), y saltar de párrafo o cambiar velocidad ya no deja segundos de silencio. Historial completo en [CHANGELOG.md](CHANGELOG.md).
 - **Soporte completo EPUB y TXT:** Incorporación de motores nativos de descompresión y lectura de texto plano sin dependencias externas pesadas.
 - **Silencio total en notificaciones de lectura:** Erradicación definitiva de pitidos o vibraciones entre fragmentos con canal de baja prioridad.
@@ -91,9 +92,9 @@ A diferencia de los lectores convencionales que pausan la voz al bloquear el tel
 
 Puedes descargar el instalador oficial desde la sección de versiones de este repositorio:
 
-- 🚀 **Descargar APK (Última versión):** [**Ir a GitHub Releases (NovelaAudioReader v2.0.1)**](../../releases/latest) *(~164 MB, versión Release firmada con voces neuronales offline)*
-- 🔒 **Verifica tu descarga:** el SHA-256 del APK v2.0.1 debe ser  
-  `29a88ee9026d1ac22b72ce3b551c77fce1408201c4bd258e6492b1c5ef75d7ac`  
+- 🚀 **Descargar APK (Última versión):** [**Ir a GitHub Releases (NovelaAudioReader v2.1.0)**](../../releases/latest) *(~163 MB, versión Release firmada con voces neuronales offline)*
+- 🔒 **Verifica tu descarga:** el SHA-256 del APK v2.1.0 debe ser  
+  `30e05f069b3c0814a705793251233505cf74744f701a735d2899f5c2c027ebbb`  
   Puedes subirlo a [VirusTotal](https://www.virustotal.com) y comparar el hash.
 
 ### Pasos de instalación:
